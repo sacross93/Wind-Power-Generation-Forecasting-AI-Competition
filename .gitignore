@@ -1,0 +1,38 @@
+# ── Python / venv ──────────────────────────────────────────────
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# ── OS ─────────────────────────────────────────────────────────
+.DS_Store
+**/.DS_Store
+
+# ── 대회 원본 제공 데이터 (용량 큼 / 재배포 안 함; 대회에서 내려받을 것) ──
+/open.zip
+/train/
+/test/
+/info.xlsx
+
+# ── 외부 데이터 (src/fetch_external.py 로 재현 가능; 사용한 것만 유지) ──
+/external/*
+!/external/ecmwf.csv
+!/external/icon.csv
+
+# ── 생성 산출물 / 대용량 모델 아티팩트 (재현 가능) ──────────────────
+/output/results/
+/output/figures/
+
+# 실험용 제출 변형 다수(97개) 는 제외하고, 핵심 결과 제출만 유지
+/output/submission_*.csv
+!/output/submission_ens3_442.csv
+!/output/submission_blend_v4_v112_50.csv
+!/output/submission_v11_2_down50.csv
+!/output/submission_v4_down50.csv
+!/output/submission_v4_down30.csv
+!/output/submission_v4.csv
+
+# ── 로그 / 임시 ─────────────────────────────────────────────────
+*.log
+/scratchpad/
